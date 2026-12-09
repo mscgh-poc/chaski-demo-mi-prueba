@@ -1,0 +1,14 @@
+{
+  "apiVersion": "backstage.io/v1alpha1",
+  "kind": "Component",
+  "metadata": {
+    "name": "chaski-demo-mi-prueba",
+    "description": "TESTING"
+  },
+  "spec": {
+    "type": "service",
+    "lifecycle": "experimental",
+    "owner": "group:default/chaski-operations",
+    "system": "system:default/chaski-demo"
+  }
+}
